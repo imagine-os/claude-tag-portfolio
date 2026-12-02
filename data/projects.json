@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:33:01.980Z",
+  "generated_at": "2026-12-02T03:00:47.402Z",
   "org": "imagine-os",
   "api_reachable": true,
   "sources": {
@@ -47,6 +47,7 @@
         "chore/manual-qa",
         "chore/release-1.2.2",
         "chore/verify-subscription-deployment",
+        "ci-8-minutes",
         "ci-by-area",
         "ci-by-area-v2",
         "claude/beautiful-allen-mrn88b",
@@ -133,21 +134,20 @@
         "feat/icons",
         "feat/invitation-vouchers",
         "feat/manual-content",
-        "feat/manual-lms",
-        "feat/media-library"
+        "feat/manual-lms"
       ],
       "has_gh_pages_branch": false,
       "has_pages_workflow": false,
       "created_at": "2026-09-17T02:34:14Z",
       "updated_at": "2026-11-12T14:48:01Z",
-      "pushed_at": "2026-12-01T01:05:10Z",
+      "pushed_at": "2026-12-01T19:18:34Z",
       "last_commit": {
-        "sha": "e93760e39ec958bfff8265509880086914e21405",
-        "date": "2026-12-01T01:05:09Z",
-        "message": "Merge pull request #188 from imagine-os/playbook-requester-profile",
+        "sha": "60df384a9960c04c0ff4dba9ad64b3cd991b21cb",
+        "date": "2026-12-01T11:41:57Z",
+        "message": "Merge pull request #189 from imagine-os/playbook-light-profile-2",
         "author": "Anuraag Basu"
       },
-      "commit_count": 1077,
+      "commit_count": 1086,
       "contributors": [
         "AnuraagBasu",
         "jmassion",
@@ -156,8 +156,8 @@
       ],
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 6147467,
-        "JavaScript": 4760661,
+        "TypeScript": 6151883,
+        "JavaScript": 4765522,
         "HTML": 622255,
         "CSS": 337447,
         "PLpgSQL": 274383,
@@ -174,7 +174,7 @@
         "Supabase",
         "GitHub Pages"
       ],
-      "size_kb": 927626,
+      "size_kb": 926837,
       "entry_point": "index.html",
       "builds_with": "npm run build",
       "deps": [
@@ -309,11 +309,11 @@
         "url": "https://hoyhumanclub.com/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:38.365Z"
+        "checked_at": "2026-12-02T02:59:00.593Z"
       },
       "screenshot": "screenshots/hoy.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://hoyhumanclub.com/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://hoyhumanclub.com/ at 1440x900 on 2026-12-02 03:00 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -339,20 +339,20 @@
       "has_pages_workflow": true,
       "created_at": "2026-11-25T08:45:43Z",
       "updated_at": "2026-11-25T08:47:35Z",
-      "pushed_at": "2026-11-30T22:07:54Z",
+      "pushed_at": "2026-12-01T06:02:08Z",
       "last_commit": {
-        "sha": "535eadbc2fd24eeabfd18e2371e104532c59d672",
-        "date": "2026-11-30T22:07:50Z",
-        "message": "Concept O: double jump and stamina flight",
+        "sha": "65487a85b441e069ea16fc2536cbe094b9cfe283",
+        "date": "2026-12-01T06:02:05Z",
+        "message": "Concept P: audience players on devices, rough-spot fixes",
         "author": "Anowar Hossain"
       },
-      "commit_count": 35,
+      "commit_count": 36,
       "contributors": [
         "anowarhdesign"
       ],
       "language": "HTML",
       "languages": {
-        "HTML": 1341086,
+        "HTML": 1363084,
         "JavaScript": 58594
       },
       "stack": [
@@ -360,7 +360,7 @@
         "Static HTML",
         "GitHub Pages"
       ],
-      "size_kb": 2296,
+      "size_kb": 2305,
       "entry_point": "index.html",
       "builds_with": null,
       "deps": [],
@@ -418,11 +418,11 @@
         "url": "https://imagine-os.github.io/JustinMassion/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:41.244Z"
+        "checked_at": "2026-12-02T02:59:03.680Z"
       },
       "screenshot": "screenshots/JustinMassion.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/JustinMassion/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/JustinMassion/ at 1440x900 on 2026-12-02 03:00 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -519,11 +519,11 @@
         "url": "https://imagine-os.github.io/Whatsapp/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:43.362Z"
+        "checked_at": "2026-12-02T02:59:06.081Z"
       },
       "screenshot": "screenshots/Whatsapp.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/Whatsapp/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/Whatsapp/ at 1440x900 on 2026-12-02 03:00 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -653,11 +653,11 @@
         "url": "https://imagine-os.github.io/client-management/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:46.761Z"
+        "checked_at": "2026-12-02T02:59:09.843Z"
       },
       "screenshot": "screenshots/client-management.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/client-management/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/client-management/ at 1440x900 on 2026-12-02 03:00 UTC",
       "category": "Tooling",
       "status": "live",
       "tags": [],
@@ -756,11 +756,11 @@
         "url": "https://imagine-os.github.io/project-pages/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:50.305Z"
+        "checked_at": "2026-12-02T02:59:13.699Z"
       },
       "screenshot": "screenshots/project-pages.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/project-pages/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/project-pages/ at 1440x900 on 2026-12-02 03:00 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -867,11 +867,11 @@
         "url": "https://imagine-os.github.io/booked-demo/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:52.827Z"
+        "checked_at": "2026-12-02T02:59:17.073Z"
       },
       "screenshot": "screenshots/booked-demo.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/booked-demo/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/booked-demo/ at 1440x900 on 2026-12-02 03:00 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1005,11 +1005,11 @@
         "url": "https://imagine-os.github.io/petrock/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:55.109Z"
+        "checked_at": "2026-12-02T02:59:20.414Z"
       },
       "screenshot": "screenshots/petrock.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/petrock/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/petrock/ at 1440x900 on 2026-12-02 03:00 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1122,11 +1122,11 @@
         "url": "https://imagine-os.github.io/visual-workbench/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:31:57.984Z"
+        "checked_at": "2026-12-02T02:59:23.778Z"
       },
       "screenshot": "screenshots/visual-workbench.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/visual-workbench/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/visual-workbench/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1251,11 +1251,11 @@
         "url": "https://imagine-os.github.io/fresh-terminal/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:01.399Z"
+        "checked_at": "2026-12-02T02:59:28.071Z"
       },
       "screenshot": "screenshots/fresh-terminal.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/fresh-terminal/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/fresh-terminal/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1370,11 +1370,11 @@
         "url": "https://imagine-os.github.io/aluzina/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:04.023Z"
+        "checked_at": "2026-12-02T02:59:33.713Z"
       },
       "screenshot": "screenshots/aluzina.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/aluzina/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/aluzina/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1526,11 +1526,11 @@
         "url": "https://imagine-os.github.io/astral-travel/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:06.814Z"
+        "checked_at": "2026-12-02T02:59:37.325Z"
       },
       "screenshot": "screenshots/astral-travel.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/astral-travel/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/astral-travel/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1663,11 +1663,11 @@
         "url": "https://imagine-os.github.io/cal-tenant-law/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:08.946Z"
+        "checked_at": "2026-12-02T02:59:40.193Z"
       },
       "screenshot": "screenshots/cal-tenant-law.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/cal-tenant-law/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/cal-tenant-law/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1789,11 +1789,11 @@
         "url": "https://imagine-os.github.io/lead-magnet/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:11.083Z"
+        "checked_at": "2026-12-02T02:59:42.897Z"
       },
       "screenshot": "screenshots/lead-magnet.png",
       "screenshot_source": "live",
-      "screenshot_note": "Kept previous screenshot; capture failed: page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot",
+      "screenshot_note": "Captured from https://imagine-os.github.io/lead-magnet/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -1959,11 +1959,11 @@
         "url": "https://imagine-os.github.io/linear-os-test/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:16.269Z"
+        "checked_at": "2026-12-02T02:59:49.109Z"
       },
       "screenshot": "screenshots/linear-os-test.png",
       "screenshot_source": "live",
-      "screenshot_note": "Kept previous screenshot; capture failed: page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot",
+      "screenshot_note": "Captured from https://imagine-os.github.io/linear-os-test/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -2084,11 +2084,11 @@
         "url": "https://imagine-os.github.io/linear-builder/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:20.629Z"
+        "checked_at": "2026-12-02T02:59:54.188Z"
       },
       "screenshot": "screenshots/linear-builder.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/linear-builder/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/linear-builder/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Tooling",
       "status": "live",
       "tags": [],
@@ -2256,11 +2256,11 @@
         "url": "https://imagine-os.github.io/empty-11/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:23.915Z"
+        "checked_at": "2026-12-02T02:59:58.033Z"
       },
       "screenshot": "screenshots/empty-11.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/empty-11/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/empty-11/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Tooling",
       "status": "live",
       "tags": [],
@@ -2563,11 +2563,11 @@
         "url": "https://imagine-os.github.io/circle-shell/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:31.095Z"
+        "checked_at": "2026-12-02T03:00:07.356Z"
       },
       "screenshot": "screenshots/circle-shell.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/circle-shell/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/circle-shell/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Prototype / Shell rebuild",
       "status": "live",
       "tags": [],
@@ -2648,7 +2648,7 @@
         "url": "https://imagine-os.github.io/sendr-rebuild/",
         "live": false,
         "http_status": 404,
-        "checked_at": "2026-12-01T02:32:33.525Z"
+        "checked_at": "2026-12-02T03:00:10.157Z"
       },
       "screenshot": null,
       "screenshot_source": "none",
@@ -2758,11 +2758,11 @@
         "url": "https://imagine-os.github.io/file-manager-designs/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:35.595Z"
+        "checked_at": "2026-12-02T03:00:12.724Z"
       },
       "screenshot": "screenshots/file-manager-designs.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/file-manager-designs/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/file-manager-designs/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Design exploration",
       "status": "live",
       "tags": [],
@@ -2861,11 +2861,11 @@
         "url": "https://imagine-os.github.io/graph-gallery/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:38.112Z"
+        "checked_at": "2026-12-02T03:00:15.735Z"
       },
       "screenshot": "screenshots/graph-gallery.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/graph-gallery/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/graph-gallery/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Design exploration",
       "status": "live",
       "tags": [],
@@ -3262,11 +3262,11 @@
         "url": "https://imagine-os.github.io/paperos/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:45.861Z"
+        "checked_at": "2026-12-02T03:00:26.172Z"
       },
       "screenshot": "screenshots/paperos.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/paperos/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/paperos/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -3393,11 +3393,11 @@
         "url": "https://imagine-os.github.io/slack-game-engine/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:48.549Z"
+        "checked_at": "2026-12-02T03:00:30.122Z"
       },
       "screenshot": "screenshots/slack-game-engine.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/slack-game-engine/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/slack-game-engine/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Game",
       "status": "live",
       "tags": [],
@@ -3482,11 +3482,11 @@
         "url": "https://imagine-os.github.io/vercel-audit/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:50.499Z"
+        "checked_at": "2026-12-02T03:00:33.005Z"
       },
       "screenshot": "screenshots/vercel-audit.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/vercel-audit/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/vercel-audit/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Audit / Report",
       "status": "live",
       "tags": [],
@@ -3586,11 +3586,11 @@
         "url": "https://imagine-os.github.io/dorum-lifestyle/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:52.996Z"
+        "checked_at": "2026-12-02T03:00:35.902Z"
       },
       "screenshot": "screenshots/dorum-lifestyle.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/dorum-lifestyle/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/dorum-lifestyle/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Product",
       "status": "live",
       "tags": [],
@@ -3672,11 +3672,11 @@
         "url": "https://imagine-os.github.io/gamma-audit/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:55.156Z"
+        "checked_at": "2026-12-02T03:00:38.887Z"
       },
       "screenshot": "screenshots/gamma-audit.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/gamma-audit/ at 1440x900 on 2026-12-01 02:33 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/gamma-audit/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Audit / Report",
       "status": "live",
       "tags": [],
@@ -3755,11 +3755,11 @@
         "url": "https://imagine-os.github.io/webflow-audit/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:57.223Z"
+        "checked_at": "2026-12-02T03:00:41.504Z"
       },
       "screenshot": "screenshots/webflow-audit.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/webflow-audit/ at 1440x900 on 2026-12-01 02:34 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/webflow-audit/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Audit / Report",
       "status": "live",
       "tags": [],
@@ -3856,11 +3856,11 @@
         "url": "https://imagine-os.github.io/rebuild-slack-shell/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:32:59.549Z"
+        "checked_at": "2026-12-02T03:00:44.468Z"
       },
       "screenshot": "screenshots/rebuild-slack-shell.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/rebuild-slack-shell/ at 1440x900 on 2026-12-01 02:34 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/rebuild-slack-shell/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Prototype / Shell rebuild",
       "status": "live",
       "tags": [],
@@ -3948,11 +3948,11 @@
         "url": "https://imagine-os.github.io/OS-Folder-Structure/",
         "live": true,
         "http_status": 200,
-        "checked_at": "2026-12-01T02:33:01.850Z"
+        "checked_at": "2026-12-02T03:00:47.306Z"
       },
       "screenshot": "screenshots/OS-Folder-Structure.png",
       "screenshot_source": "live",
-      "screenshot_note": "Captured from https://imagine-os.github.io/OS-Folder-Structure/ at 1440x900 on 2026-12-01 02:34 UTC",
+      "screenshot_note": "Captured from https://imagine-os.github.io/OS-Folder-Structure/ at 1440x900 on 2026-12-02 03:01 UTC",
       "category": "Design exploration",
       "status": "live",
       "tags": [],
